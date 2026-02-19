@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1c8bcc5d-da77-41e7-9013-9ee0d397c8b3" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2vEfLQWLb3J73zIta6r1Acbb7x2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Cliente.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.GameEngineTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameObjectTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PoligonoTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PontoTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TransformTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/suhhf/Downloads/GameEngineRodrigo/GameEngineCompleto/assets&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\suhhf\Downloads\GameEngineRodrigo\GameEngineCompleto\assets" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-125ca727e0f0-intellij.indexing.shared.core-IU-243.24978.46" />
+        <option value="bundled-js-predefined-d6986cc7102b-76f8388c3a79-JavaScript-IU-243.24978.46" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1c8bcc5d-da77-41e7-9013-9ee0d397c8b3" name="Changes" comment="" />
+      <created>1743715099519</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743715099519</updated>
+      <workItem from="1743715101605" duration="5535000" />
+      <workItem from="1743856471061" duration="1210000" />
+      <workItem from="1743864313520" duration="43000" />
+      <workItem from="1744106468937" duration="1329000" />
+      <workItem from="1744107892617" duration="790000" />
+      <workItem from="1745227241315" duration="2231000" />
+      <workItem from="1745245818161" duration="6236000" />
+      <workItem from="1745577559628" duration="3867000" />
+      <workItem from="1745683191933" duration="2576000" />
+      <workItem from="1745831486052" duration="4457000" />
+      <workItem from="1745921837789" duration="1413000" />
+      <workItem from="1745931386917" duration="1317000" />
+      <workItem from="1745962256230" duration="602000" />
+      <workItem from="1745965091587" duration="2001000" />
+      <workItem from="1746006145772" duration="4152000" />
+      <workItem from="1746024201228" duration="608000" />
+      <workItem from="1746092128001" duration="5252000" />
+      <workItem from="1746109378569" duration="13889000" />
+      <workItem from="1746481749263" duration="26000" />
+      <workItem from="1746563748258" duration="5339000" />
+      <workItem from="1746602948484" duration="2525000" />
+      <workItem from="1746605701709" duration="13816000" />
+      <workItem from="1746629957480" duration="27000" />
+      <workItem from="1746630020672" duration="20110000" />
+      <workItem from="1746719302856" duration="113000" />
+      <workItem from="1746724336043" duration="481000" />
+      <workItem from="1746725056414" duration="947000" />
+      <workItem from="1746734064497" duration="3949000" />
+      <workItem from="1746781387168" duration="10893000" />
+      <workItem from="1746880440583" duration="275000" />
+      <workItem from="1746886351260" duration="1932000" />
+      <workItem from="1746956427957" duration="399000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Sounds.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
